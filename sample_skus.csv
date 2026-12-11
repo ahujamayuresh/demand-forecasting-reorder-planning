@@ -1,0 +1,5 @@
+sku,last_60d_units,last_180d_units,trend_pct,stock,wip
+DEMO-001,420,1100,10,240,50
+DEMO-002,180,600,-5,300,0
+DEMO-003,95,240,20,40,20
+DEMO-004,540,1500,0,320,100
